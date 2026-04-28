@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "GFG Auto-Watch",
+  "version": "1.0",
+  "description": "Automates GFG course videos: autoplay, 2x speed, 240p quality, and auto-advance to next.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.geeksforgeeks.org/batch/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GFG Auto-Watch"
+  },
+  "permissions": ["storage"]
+}
